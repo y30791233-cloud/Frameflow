@@ -1,0 +1,2 @@
+# Optional speech-to-text; install separately from core backend.
+openai-whisper>=20231117
